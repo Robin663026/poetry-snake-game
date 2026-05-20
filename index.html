@@ -1,0 +1,2170 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://3ezkewl1afihar2ynu300uchl4xxsh7xqu82uphvuon1lnhqr6-h906969431.scf.usercontent.goog/426aec8e-7861-4a0e-9b77-b3749b6f467a -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6Ijg4NWQ3NDljYzY2NDljMDMxOWY1YmJlYWYwMWU4ZmVjZDIyZjk1YzQiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjg1ODY2MzA1NDAzNTU1NzQ2NSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2IyZDZlOTk2MDkwZDE0ZDVfcG9ldHJ5X3NuYWtlLmh0bWwtMTMyIn0sImV4cCI6MTc3ODkzODkzMywiaWF0IjoxNzc4OTM1MzMzLCJhbGciOiJSUzI1NiJ9.DGlX652Wer1T44EGGrQZgXv1RcS-PV4UnV9W035ty3SCxgY4QOygDIe7TBBPEoqjkRboSv9Hx9OP7SJzJpNu1DFSeYEQIK8MfsOG5ZT3LcIcpasxLG-qHa8uo7DzIpkghZ1cVZx6XKJHCja8voUo-MxEaRivrYCPfWbx24CyCsRgbTVlXmUNfh_PYGP1MwwhzttzrZtjEbecIwEntwKUZVK_uVdPfVTSNm03BLWxiCAjzF_z3kjY4RnU8gGAcnWDPx4ku6UMjVzcYRNY-ACSH-N1tHimUVdE8B7961D7qv2Vac4j2xJiPemhQmM6Ls3CsFbyeymQ6ZKg3LdOJDXluQ","c_b2d6e996090d14d5_poetry_snake.html-132")</script><script>(function(){'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){var c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){var b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){let [c,,e]=ia.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;var c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){var d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){var d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function ua(a,b){return t(function*(){var d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){var d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){var {width:d,height:c}=A(a,b),e=yield wa(a,b);e=yield B(e);var f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;let c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){var b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+})();</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.g=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.h="";var l=0,t=null,r=null,q=[],F=new TextEncoder,G=new TextDecoder;
+c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*16|0;return(f===
+"x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;(g=t)==null||g.postMessage(a)}};
+Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image"]})</script><script>(function(){'use strict';var a=function(){window.parent.postMessage({type:"interaction"},"*")};window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>诗词贪吃蛇 - 古诗文背诵游戏</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts for Chinese Style (Optional/Fallback to elegant sans/serif) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&display=swap');
+        
+        body {
+            font-family: 'Noto Serif SC', 'Georgia', 'Source Han Serif SC', 'SimSun', serif;
+            background-image: radial-gradient(#fbf8f3 60%, #eedfcc 100%);
+        }
+        
+        /* Custom scrollbar for classical ink style */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1ebd9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #8c7b64;
+            border-radius: 3px;
+        }
+        
+        /* Snake board retro texture */
+        .board-bg {
+            background-color: #f7f3e8;
+            background-image: 
+                linear-gradient(rgba(140, 123, 100, 0.08) 1.5px, transparent 1.5px),
+                linear-gradient(90deg, rgba(140, 123, 100, 0.08) 1.5px, transparent 1.5px);
+            background-size: 20px 20px;
+        }
+
+        /* Brush strokes animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-y-0{top:0px;bottom:0px}.-bottom-10{bottom:-2.5rem}.-right-10{right:-2.5rem}.right-0{right:0px}.right-4{right:1rem}.top-0{top:0px}.top-4{top:1rem}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mx-0\.5{margin-left:0.125rem;margin-right:0.125rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-11{height:2.75rem}.h-full{height:100%}.h-8{height:2rem}.max-h-\[250px\]{max-height:250px}.max-h-\[90vh\]{max-height:90vh}.max-h-full{max-height:100%}.min-h-screen{min-height:100vh}.min-h-\[160px\]{min-height:160px}.min-h-\[300px\]{min-height:300px}.w-11{width:2.75rem}.w-full{width:100%}.w-8{width:2rem}.max-w-7xl{max-width:80rem}.max-w-full{max-width:100%}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-grow{flex-grow:1}.translate-x-full{--tw-translate-x:100%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-95{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes spin{to{transform:rotate(360deg)}}.animate-spin{animation:spin 1s linear infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-crosshair{cursor:crosshair}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.appearance-none{-webkit-appearance:none;appearance:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y-auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/40{border-color:rgb(253 230 138 / 0.4)}.border-amber-200\/50{border-color:rgb(253 230 138 / 0.5)}.border-amber-900\/10{border-color:rgb(120 53 15 / 0.1)}.border-amber-900\/15{border-color:rgb(120 53 15 / 0.15)}.border-amber-900\/20{border-color:rgb(120 53 15 / 0.2)}.border-amber-900\/30{border-color:rgb(120 53 15 / 0.3)}.border-amber-950{--tw-border-opacity:1;border-color:rgb(69 26 3 / var(--tw-border-opacity, 1))}.border-stone-100{--tw-border-opacity:1;border-color:rgb(245 245 244 / var(--tw-border-opacity, 1))}.border-stone-200{--tw-border-opacity:1;border-color:rgb(231 229 228 / var(--tw-border-opacity, 1))}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity, 1))}.border-rose-400{--tw-border-opacity:1;border-color:rgb(251 113 133 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-50\/50{background-color:rgb(255 251 235 / 0.5)}.bg-amber-50\/60{background-color:rgb(255 251 235 / 0.6)}.bg-amber-50\/80{background-color:rgb(255 251 235 / 0.8)}.bg-amber-700{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.bg-amber-800{--tw-bg-opacity:1;background-color:rgb(146 64 14 / var(--tw-bg-opacity, 1))}.bg-amber-900{--tw-bg-opacity:1;background-color:rgb(120 53 15 / var(--tw-bg-opacity, 1))}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity, 1))}.bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity, 1))}.bg-stone-200\/50{background-color:rgb(231 229 228 / 0.5)}.bg-stone-300{--tw-bg-opacity:1;background-color:rgb(214 211 209 / var(--tw-bg-opacity, 1))}.bg-stone-50{--tw-bg-opacity:1;background-color:rgb(250 250 249 / var(--tw-bg-opacity, 1))}.bg-stone-900\/60{background-color:rgb(28 25 23 / 0.6)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/70{background-color:rgb(255 255 255 / 0.7)}.bg-white\/80{background-color:rgb(255 255 255 / 0.8)}.bg-rose-100{--tw-bg-opacity:1;background-color:rgb(255 228 230 / var(--tw-bg-opacity, 1))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-700{--tw-gradient-from:#b45309 var(--tw-gradient-from-position);--tw-gradient-to:rgb(180 83 9 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-amber-900{--tw-gradient-to:#78350f var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.pb-3{padding-bottom:0.75rem}.pr-2{padding-right:0.5rem}.pr-8{padding-right:2rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-center{text-align:center}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-5xl{font-size:3rem;line-height:1}.text-9xl{font-size:8rem;line-height:1}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-semibold{font-weight:600}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-stone-800{--tw-text-opacity:1;color:rgb(41 37 36 / var(--tw-text-opacity, 1))}.text-amber-100{--tw-text-opacity:1;color:rgb(254 243 199 / var(--tw-text-opacity, 1))}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-50{--tw-text-opacity:1;color:rgb(255 251 235 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.text-stone-300\/10{color:rgb(214 211 209 / 0.1)}.text-stone-500{--tw-text-opacity:1;color:rgb(120 113 108 / var(--tw-text-opacity, 1))}.text-stone-600{--tw-text-opacity:1;color:rgb(87 83 78 / var(--tw-text-opacity, 1))}.text-stone-700{--tw-text-opacity:1;color:rgb(68 64 60 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-rose-800{--tw-text-opacity:1;color:rgb(159 18 57 / var(--tw-text-opacity, 1))}.text-stone-400{--tw-text-opacity:1;color:rgb(168 162 158 / var(--tw-text-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.hover\:bg-amber-100\/50:hover{background-color:rgb(254 243 199 / 0.5)}.hover\:bg-amber-200:hover{--tw-bg-opacity:1;background-color:rgb(253 230 138 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-900:hover{--tw-bg-opacity:1;background-color:rgb(120 53 15 / var(--tw-bg-opacity, 1))}.hover\:bg-stone-300:hover{--tw-bg-opacity:1;background-color:rgb(214 211 209 / var(--tw-bg-opacity, 1))}.hover\:from-amber-800:hover{--tw-gradient-from:#92400e var(--tw-gradient-from-position);--tw-gradient-to:rgb(146 64 14 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-amber-950:hover{--tw-gradient-to:#451a03 var(--tw-gradient-to-position)}.hover\:text-amber-600:hover{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.hover\:text-stone-800:hover{--tw-text-opacity:1;color:rgb(41 37 36 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-700:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(180 83 9 / var(--tw-ring-opacity, 1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:bg-amber-800:active{--tw-bg-opacity:1;background-color:rgb(146 64 14 / var(--tw-bg-opacity, 1))}.active\:bg-amber-950:active{--tw-bg-opacity:1;background-color:rgb(69 26 3 / var(--tw-bg-opacity, 1))}.active\:text-amber-50:active{--tw-text-opacity:1;color:rgb(255 251 235 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:max-w-md{max-width:28rem}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:text-right{text-align:right}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 768px){.md\:hidden{display:none}.md\:h-10{height:2.5rem}.md\:min-h-\[400px\]{min-height:400px}.md\:w-10{width:2.5rem}.md\:p-6{padding:1.5rem}.md\:py-6{padding-top:1.5rem;padding-bottom:1.5rem}.md\:text-2xl{font-size:1.5rem;line-height:2rem}.md\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:mt-0{margin-top:0px}.lg\:max-h-full{max-height:100%}.lg\:w-auto{width:auto}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen flex flex-col justify-between text-stone-800">
+
+    <!-- Header -->
+    <header class="border-b border-amber-900/20 bg-amber-50/80 backdrop-blur-md sticky top-0 z-50 px-4 py-3 shadow-sm">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center space-x-3">
+                <div class="bg-amber-900 text-amber-100 p-2.5 rounded-full shadow-inner flex items-center justify-center">
+                    <i class="fa-solid fa-feather-pointed text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-black text-amber-950 tracking-wider">诗词贪吃蛇</h1>
+                    <p class="text-xs text-stone-600 font-sans">游弋墨海，吞吐诗篇 • 寓教于乐背古诗</p>
+                </div>
+            </div>
+            
+            <div class="flex items-center gap-2">
+                <!-- Preset Poems Selector -->
+                <div class="relative">
+                    <select id="poem-select" class="appearance-none bg-stone-100 border border-stone-300 text-stone-800 py-1.5 px-4 pr-8 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-amber-700 font-sans cursor-pointer">
+                        <!-- Loaded dynamically -->
+                    <option value="jingshi">静夜思 (李白)</option><option value="guanquelou">登鹳雀楼 (王之涣)</option><option value="chunxiao">春晓 (孟浩然)</option><option value="minnong">悯农 (李绅)</option><option value="jiangjinjiu">将进酒(精选) (李白)</option></select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-stone-600">
+                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                    </div>
+                </div>
+                
+                <!-- Help Button -->
+                <button onclick="toggleHelpModal(true)" class="bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-200 px-3 py-1.5 rounded-lg transition-all text-sm font-semibold flex items-center gap-1">
+                    <i class="fa-regular fa-circle-question"></i>
+                    <span class="hidden sm:inline">玩法说明</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 py-4 md:py-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+        
+        <!-- Left: Poetry Display Section (4 cols on lg) -->
+        <section class="lg:col-span-4 flex flex-col gap-4 bg-amber-50/60 border border-amber-900/15 rounded-2xl p-4 md:p-6 shadow-md relative overflow-hidden">
+            <!-- Background brush effect -->
+            <div class="absolute -bottom-10 -right-10 text-stone-300/10 text-9xl pointer-events-none select-none select-none font-black">雅</div>
+            
+            <div class="flex justify-between items-center border-b border-amber-900/10 pb-3 z-10">
+                <div class="flex items-center gap-2">
+                    <span class="text-xs bg-amber-800 text-amber-100 px-2 py-0.5 rounded font-sans" id="poem-dynasty">唐</span>
+                    <h2 class="text-lg md:text-xl font-bold text-amber-950" id="poem-title">静夜思</h2>
+                    <span class="text-xs text-stone-500 font-sans" id="poem-author">李白</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                    <button id="btn-audio-recite" onclick="reciteCurrentPoem()" class="text-amber-800 hover:text-amber-600 p-1.5 rounded hover:bg-amber-100/50 transition" title="朗读全诗">
+                        <i class="fa-solid fa-volume-high text-lg"></i>
+                    </button>
+                    <button onclick="openExplainPanel()" class="text-amber-800 hover:text-amber-600 p-1.5 rounded hover:bg-amber-100/50 transition" title="AI 诗词深度解析">
+                        <i class="fa-solid fa-wand-magic-sparkles text-lg"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Scrollable Poem Body -->
+            <div class="flex-grow flex flex-col justify-center items-center py-6 overflow-y-auto max-h-[250px] lg:max-h-full min-h-[160px] text-center z-10">
+                <div id="poem-container" class="space-y-4 tracking-widest leading-relaxed text-stone-800 text-lg md:text-2xl font-semibold select-none"><div class="py-1 flex flex-wrap justify-center items-center gap-1.5"><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-rose-100 border-rose-400 text-rose-800 shadow-sm font-black scale-105 animate-pulse">床</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">前</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">明</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">月</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">光</span><span class="text-stone-400 font-sans mx-0.5">，</span></div><div class="py-1 flex flex-wrap justify-center items-center gap-1.5"><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">疑</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">是</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">地</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">上</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">霜</span><span class="text-stone-400 font-sans mx-0.5">。</span></div><div class="py-1 flex flex-wrap justify-center items-center gap-1.5"><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">举</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">头</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">望</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">明</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">月</span><span class="text-stone-400 font-sans mx-0.5">，</span></div><div class="py-1 flex flex-wrap justify-center items-center gap-1.5"><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">低</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">头</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">思</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">故</span><span class="w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 bg-white border-stone-200 text-stone-700 shadow-sm">乡</span><span class="text-stone-400 font-sans mx-0.5">。</span></div></div>
+            </div>
+
+            <!-- Poem Progress Tracker & Settings -->
+            <div class="border-t border-amber-900/10 pt-3 flex flex-col gap-2 text-xs font-sans text-stone-600 z-10">
+                <div class="flex justify-between">
+                    <span>背诵进度：</span>
+                    <span class="font-bold text-amber-900" id="game-progress">0%</span>
+                </div>
+                <div class="w-full bg-stone-200 rounded-full h-1.5">
+                    <div id="game-progress-bar" class="bg-amber-700 h-1.5 rounded-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+                <p id="difficulty-note" class="text-[11px] text-amber-800 italic mt-1 bg-amber-50 p-2 rounded border border-amber-200/40">
+                    提示：初阶模式会在左侧高亮出下一个即将要吃的字。
+                </p>
+            </div>
+        </section>
+
+        <!-- Right: Snake Arena & Controls (8 cols on lg) -->
+        <section class="lg:col-span-8 flex flex-col gap-4">
+            
+            <!-- Dashboard (Config modules + Scores) -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5 bg-white/70 backdrop-blur-sm border border-stone-200 rounded-2xl p-2.5 shadow-sm font-sans text-stone-800">
+                <!-- Difficulty Selection -->
+                <div class="flex flex-col justify-between p-2 bg-stone-50 border border-stone-100 rounded-xl">
+                    <span class="text-[11px] text-stone-500 font-semibold">难易度</span>
+                    <select id="difficulty-select" onchange="changeDifficulty(this.value)" class="bg-transparent text-xs font-bold text-amber-900 focus:outline-none cursor-pointer mt-1">
+                        <option value="easy">初阶(提示)</option>
+                        <option value="medium">中阶(默背)</option>
+                        <option value="hard">高阶(挖空)</option>
+                    </select>
+                </div>
+
+                <!-- Skin Selection -->
+                <div class="flex flex-col justify-between p-2 bg-stone-50 border border-stone-100 rounded-xl">
+                    <span class="text-[11px] text-stone-500 font-semibold">蛇身皮肤</span>
+                    <select id="skin-select" onchange="changeSkin(this.value)" class="bg-transparent text-xs font-bold text-amber-900 focus:outline-none cursor-pointer mt-1">
+                        <option value="ink">水墨乌金</option>
+                        <option value="vermillion">朱砂红印</option>
+                        <option value="porcelain">青花碎瓷</option>
+                        <option value="jade">翡翠凝脂</option>
+                        <option value="gold">皇家御金</option>
+                    </select>
+                </div>
+
+                <!-- BGM Selection -->
+                <div class="flex flex-col justify-between p-2 bg-stone-50 border border-stone-100 rounded-xl">
+                    <span class="text-[11px] text-stone-500 font-semibold">背景音乐</span>
+                    <select id="bgm-select" onchange="changeBgm(this.value)" class="bg-transparent text-xs font-bold text-amber-900 focus:outline-none cursor-pointer mt-1">
+                        <option value="none">静音</option>
+                        <option value="guqin">高山流水</option>
+                        <option value="xiao">平湖秋月</option>
+                        <option value="pipa">十面埋伏</option>
+                    </select>
+                </div>
+
+                <!-- Volume Slider -->
+                <div class="flex flex-col justify-between p-1.5 bg-stone-50 border border-stone-100 rounded-xl">
+                    <span class="text-[11px] text-stone-500 font-semibold flex justify-between">
+                        <span>音量</span>
+                        <span id="volume-val" class="font-bold text-amber-800 text-[10px]">30%</span>
+                    </span>
+                    <input type="range" id="bgm-volume" min="0" max="0.5" step="0.01" value="0.15" oninput="changeBgmVolume(this.value)" class="w-full accent-amber-800 h-1 bg-stone-300 rounded-lg appearance-none cursor-pointer mt-1">
+                </div>
+                
+                <!-- Target Char -->
+                <div class="flex flex-col justify-between p-2 bg-stone-50 border border-stone-100 rounded-xl">
+                    <span class="text-[11px] text-stone-500 font-semibold">当前目标</span>
+                    <span id="target-char-display" class="text-base font-black text-amber-800 mt-1">床</span>
+                </div>
+
+                <!-- Scores -->
+                <div class="flex flex-col justify-between p-2 bg-stone-50 border border-stone-100 rounded-xl">
+                    <span class="text-[11px] text-stone-500 font-semibold">当前得分</span>
+                    <span id="score-display" class="text-base font-bold text-emerald-700 mt-1">0</span>
+                </div>
+
+                <!-- Lives -->
+                <div class="flex flex-col justify-between p-2 bg-stone-50 border border-stone-100 rounded-xl">
+                    <span class="text-[11px] text-stone-500 font-semibold">剩余生命</span>
+                    <div class="flex gap-0.5 text-rose-500 text-xs mt-1.5" id="lives-display"></div>
+                </div>
+            </div>
+
+            <!-- Game Arena -->
+            <div class="relative flex-grow bg-stone-100 rounded-2xl shadow-inner border border-stone-300 overflow-hidden min-h-[300px] md:min-h-[400px] flex items-center justify-center">
+                <!-- Retro Parchment board background -->
+                <canvas id="game-canvas" class="board-bg block shadow-md cursor-crosshair transition-all max-w-full max-h-full" width="380" height="380"></canvas>
+                
+                <!-- Start / Pause / GameOver Overlay Screen -->
+                <div id="screen-overlay" class="absolute inset-0 bg-stone-900/60 backdrop-blur-sm flex flex-col items-center justify-center text-center p-6 z-20">
+                    <div class="bg-amber-50 border-2 border-amber-900/30 p-8 rounded-2xl max-w-md shadow-2xl space-y-4 max-w-sm sm:max-w-md transform scale-95 transition-all">
+                        <div class="text-amber-900 text-5xl mb-2">
+                            <i id="overlay-icon" class="fa-solid fa-scroll"></i>
+                        </div>
+                        <h3 id="overlay-title" class="text-2xl font-bold text-amber-950">《静夜思》准备就绪</h3>
+                        <p id="overlay-desc" class="text-sm text-stone-600 font-sans leading-relaxed">选择当前难度，准备开始背书挑战！</p>
+                        <div class="pt-2">
+                            <button id="overlay-btn" onclick="startGame()" class="w-full bg-amber-800 hover:bg-amber-900 active:bg-amber-950 text-amber-100 font-bold py-3 px-6 rounded-xl shadow-md transition transform active:scale-95 text-base flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-play"></i>
+                                <span>开始</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls Panel & Mobiles D-PAD -->
+            <div class="flex flex-wrap items-center justify-between gap-4 bg-stone-50 border border-stone-200 p-4 rounded-2xl">
+                <!-- Action Controls Left -->
+                <div class="flex gap-2">
+                    <button onclick="togglePause()" class="bg-amber-800 hover:bg-amber-900 text-amber-50 px-4 py-2 rounded-xl text-sm font-sans transition flex items-center gap-1.5 shadow-sm">
+                        <i id="pause-icon" class="fa-solid fa-pause"></i>
+                        <span id="pause-text">暂停</span>
+                    </button>
+                    <button onclick="resetGame()" class="bg-stone-200 hover:bg-stone-300 text-stone-800 px-4 py-2 rounded-xl text-sm font-sans transition flex items-center gap-1.5 shadow-sm">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        <span>重置</span>
+                    </button>
+                </div>
+
+                <!-- Virtual Touch D-Pad for mobile -->
+                <div class="flex items-center gap-1.5 md:hidden">
+                    <div class="grid grid-cols-3 gap-1">
+                        <div></div>
+                        <button onclick="sendDirection(&#39;UP&#39;)" class="bg-stone-300 active:bg-amber-800 active:text-amber-50 w-11 h-11 rounded-lg flex items-center justify-center shadow-sm text-lg transition"><i class="fa-solid fa-caret-up"></i></button>
+                        <div></div>
+                        <button onclick="sendDirection(&#39;LEFT&#39;)" class="bg-stone-300 active:bg-amber-800 active:text-amber-50 w-11 h-11 rounded-lg flex items-center justify-center shadow-sm text-lg transition"><i class="fa-solid fa-caret-left"></i></button>
+                        <div class="bg-stone-200/50 w-11 h-11 rounded-lg flex items-center justify-center text-xs text-stone-500 font-sans font-bold">蛇</div>
+                        <button onclick="sendDirection(&#39;RIGHT&#39;)" class="bg-stone-300 active:bg-amber-800 active:text-amber-50 w-11 h-11 rounded-lg flex items-center justify-center shadow-sm text-lg transition"><i class="fa-solid fa-caret-right"></i></button>
+                        <div></div>
+                        <button onclick="sendDirection(&#39;DOWN&#39;)" class="bg-stone-300 active:bg-amber-800 active:text-amber-50 w-11 h-11 rounded-lg flex items-center justify-center shadow-sm text-lg transition"><i class="fa-solid fa-caret-down"></i></button>
+                        <div></div>
+                    </div>
+                </div>
+
+                <!-- AI and Custom Poetry Generation section -->
+                <div class="flex flex-col sm:flex-row gap-2 w-full lg:w-auto mt-2 lg:mt-0 items-stretch sm:items-center">
+                    <div class="text-xs text-stone-500 sm:text-right font-sans pr-2">
+                        <span class="font-bold text-amber-900 block"><i class="fa-solid fa-microchip"></i> Gemini 智能大联能</span>
+                        觉得不够挑战？让 AI 生成任何主题的原创诗词吧！
+                    </div>
+                    <button onclick="openAICreationModal()" class="bg-gradient-to-r from-amber-700 to-amber-900 hover:from-amber-800 hover:to-amber-950 text-amber-100 font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm font-sans flex items-center justify-center gap-1.5 shadow-md hover:shadow-lg transition-all duration-300">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>AI 生成诗词</span>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- AI Explanation and Companion Drawer / Panel -->
+    <section id="ai-panel" class="fixed top-0 right-0 w-full max-w-md h-full bg-stone-50 border-l border-amber-900/10 shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out z-50 flex flex-col justify-between text-stone-800">
+        <!-- Drawer Header -->
+        <div class="bg-amber-900 text-amber-100 p-4 flex items-center justify-between border-b border-amber-950">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-brain"></i>
+                <h3 class="font-bold text-lg tracking-wide">AI 诗词导师</h3>
+            </div>
+            <button onclick="closeExplainPanel()" class="text-amber-200 hover:text-white transition p-1 text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Scrollable content -->
+        <div class="flex-grow overflow-y-auto p-4 md:p-6 space-y-4 font-sans text-sm leading-relaxed" id="ai-response-container">
+            <div class="bg-amber-50 border border-amber-200 p-4 rounded-xl text-stone-700">
+                <p class="font-bold text-amber-950 mb-1"><i class="fa-solid fa-circle-info"></i> 学贯中西，诗意悠扬</p>
+                这里能帮您深入剖析当前古诗。点击下方“开始解析”或向 AI 提问有关这首诗的创作背景、艺术手法或现代翻译。
+            </div>
+            <div id="ai-explain-result" class="space-y-4 prose text-stone-700">
+                <!-- AI dynamic explanation content loaded here -->
+            </div>
+        </div>
+
+        <!-- Bottom Input panel -->
+        <div class="p-4 border-t border-stone-200 bg-white flex flex-col gap-2">
+            <div class="flex gap-2">
+                <input type="text" id="ai-query-input" placeholder="向 AI 提问，如：&#39;解释这首诗中月亮的意象&#39;" class="flex-grow text-xs border border-stone-300 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-700">
+                <button onclick="submitAIQuery()" class="bg-amber-800 text-white rounded-xl px-4 py-2 hover:bg-amber-900 transition flex items-center justify-center text-xs font-bold gap-1">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>发送</span>
+                </button>
+            </div>
+            <button onclick="generateExplanation()" class="w-full bg-amber-100 hover:bg-amber-200 text-amber-950 font-bold py-2 rounded-xl text-xs transition border border-amber-200 flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-scroll"></i>
+                <span>深度解析当前古诗词</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Modal: AI Poetry Creation -->
+    <div id="ai-creation-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden">
+        <div class="bg-stone-50 border-2 border-amber-900/30 rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
+            <button onclick="closeAICreationModal()" class="absolute top-4 right-4 text-stone-500 hover:text-stone-800 transition text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="text-center space-y-2 mb-4">
+                <div class="text-amber-800 text-3xl">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h3 class="text-xl font-bold text-amber-950">AI 自定义主题诗词创作</h3>
+                <p class="text-xs text-stone-500 font-sans">
+                    您可以输入任意主题（如：程序员、电子游戏、春雨、童年），AI 将根据您的要求即时创作一首古典格律的五言绝句或七言绝句，并立刻作为您的专属贪吃蛇关卡！
+                </p>
+            </div>
+
+            <div class="space-y-4 font-sans">
+                <div>
+                    <label class="block text-xs font-bold text-stone-600 mb-1">诗词主题 / 创意描述</label>
+                    <input type="text" id="ai-prompt" placeholder="例如：赞美写代码的程序员、描写科幻宇宙" class="w-full text-sm border border-stone-300 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-700">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-stone-600 mb-1">格式选择</label>
+                        <select id="ai-format" class="w-full text-sm border border-stone-300 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-700">
+                            <option value="5-char">五言绝句 (20字)</option>
+                            <option value="7-char" selected="">七言绝句 (28字)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-stone-600 mb-1">情感基调</label>
+                        <select id="ai-tone" class="w-full text-sm border border-stone-300 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-700">
+                            <option value="happy">欢快</option>
+                            <option value="grand">豪迈大气</option>
+                            <option value="thoughtful">充满哲理</option>
+                            <option value="nostalgic">伤怀古典</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="ai-gen-loader" class="hidden flex flex-col items-center justify-center p-4 bg-amber-50/50 rounded-xl border border-amber-200/50">
+                    <div class="animate-spin text-amber-800 text-2xl mb-2"><i class="fa-solid fa-yin-yang"></i></div>
+                    <span class="text-xs text-amber-950">AI 正在研墨，构思绝妙佳作... 约需数秒</span>
+                </div>
+
+                <button onclick="submitAICreation()" class="w-full bg-amber-800 hover:bg-amber-900 text-amber-50 font-bold py-3 rounded-xl shadow-md transition transform active:scale-95 text-sm flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-sparkles"></i>
+                    <span>开始研墨创作</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Help Guide -->
+    <div id="help-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden">
+        <div class="bg-amber-50 border-2 border-amber-900/30 rounded-2xl max-w-md w-full p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="toggleHelpModal(false)" class="absolute top-4 right-4 text-stone-500 hover:text-stone-800 transition text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="space-y-4">
+                <div class="text-center">
+                    <h3 class="text-xl font-bold text-amber-950">📖 《诗词贪吃蛇》研墨指南</h3>
+                    <p class="text-xs text-stone-500 font-sans mt-1">寓教于乐，游龙墨绘，助您轻松成诵</p>
+                </div>
+                
+                <div class="space-y-3 font-sans text-sm text-stone-700 leading-relaxed">
+                    <div class="bg-white/80 border border-stone-200 p-3 rounded-xl">
+                        <p class="font-bold text-amber-900 flex items-center gap-1.5"><i class="fa-solid fa-gamepad"></i> 玩法核心</p>
+                        <p class="text-xs mt-1">控制贪吃蛇在棋盘中行进。棋盘中会散落很多汉字，您需要寻找**古诗中的下一个字（即当前亮红高亮/或您背诵需要填补的字）**让蛇吃下。</p>
+                    </div>
+
+                    <div class="bg-white/80 border border-stone-200 p-3 rounded-xl">
+                        <p class="font-bold text-amber-900 flex items-center gap-1.5"><i class="fa-solid fa-compass"></i> 控制方式</p>
+                        <p class="text-xs mt-1">
+                            • **键盘：** 使用 方向键 (↑↓←→) 或 WASD 键控制贪吃蛇转向。<br>
+                            • **移动端：** 可以在屏幕上直接**上下左右滑动手势**控制转向，也可以点击底部的方向盘微调。
+                        </p>
+                    </div>
+
+                    <div class="bg-white/80 border border-stone-200 p-3 rounded-xl">
+                        <p class="font-bold text-amber-900 flex items-center gap-1.5"><i class="fa-solid fa-layer-group"></i> 难关法则</p>
+                        <p class="text-xs mt-1">
+                            • **初阶**：有完整原诗作为提示，且棋盘上的目标汉字会非常明确地标出。适合新诗学习。<br>
+                            • **中阶**：有完整原诗，但棋盘上没有目标指示，需要自己边背边搜寻。<br>
+                            • **高阶**：左侧原诗的部分汉字将被挖空掩藏，彻底检验您的背诵记忆！
+                        </p>
+                    </div>
+
+                    <div class="bg-white/80 border border-stone-200 p-3 rounded-xl">
+                        <p class="font-bold text-amber-900 flex items-center gap-1.5"><i class="fa-solid fa-skull"></i> 失败判准</p>
+                        <p class="text-xs mt-1">吃错字、撞墙、咬到自己尾巴都会扣除1点生命，共有3点生命。生命耗尽即宣告游戏结束。</p>
+                    </div>
+                </div>
+
+                <button onclick="toggleHelpModal(false)" class="w-full bg-amber-800 hover:bg-amber-900 text-white font-bold py-2.5 rounded-xl text-sm transition-all shadow-sm">
+                    我知道了，开始游戏！
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="border-t border-stone-200 bg-stone-100 py-3 text-center text-xs text-stone-500 font-sans px-4">
+        <p>© 2026 诗词贪吃蛇游戏。水墨书绘，弘扬国学国粹。</p>
+    </footer>
+
+    <!-- Audio synthesizer and TTS logic -->
+    <script>
+        // Preset Poems DB
+        const PRESET_POEMS = [
+            {
+                id: "jingshi",
+                title: "静夜思",
+                author: "李白",
+                dynasty: "唐",
+                content: "床前明月光，疑是地上霜。举头望明月，低头思故乡。"
+            },
+            {
+                id: "guanquelou",
+                title: "登鹳雀楼",
+                author: "王之涣",
+                dynasty: "唐",
+                content: "白日依山尽，黄河入海流。欲穷千里目，更上一层楼。"
+            },
+            {
+                id: "chunxiao",
+                title: "春晓",
+                author: "孟浩然",
+                dynasty: "唐",
+                content: "春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。"
+            },
+            {
+                id: "minnong",
+                title: "悯农",
+                author: "李绅",
+                dynasty: "唐",
+                content: "锄禾日当午，汗滴禾下土。谁知盘中餐，粒粒皆辛苦。"
+            },
+            {
+                id: "jiangjinjiu",
+                title: "将进酒(精选)",
+                author: "李白",
+                dynasty: "唐",
+                content: "君不见，黄河之水天上来，奔流到海不复回。君不见，高堂明镜悲白发，朝如青丝暮成雪。人生得意须尽欢，莫使金樽空对月。"
+            }
+        ];
+
+        // State Manager
+        let currentPoem = PRESET_POEMS[0];
+        let pureChars = []; // Array of pure Chinese characters (no punctuations) for eating logic
+        let rawCharMap = []; // Maps index in pureChars to original index in currentPoem.content string
+        let hiddenIndices = []; // Indices in pureChars that are hidden (Advanced difficulty)
+        let targetIndex = 0; // Current index in pureChars that needs to be eaten
+        let difficulty = 'easy'; // easy, medium, hard
+        let snakeSkin = 'ink';   // ink, vermillion, porcelain, jade, gold
+        let currentBgm = 'none'; // none, guqin, xiao, pipa
+        let score = 0;
+        let lives = 3;
+        let isGameOver = false;
+        let isGameWon = false;
+        let isPaused = true;
+
+        // Snake Mechanics
+        let canvas, ctx;
+        let gridCount = 20; // 20x20 grid
+        let gridSize = 20; // Size of grid cell in pixels (recalculated dynamically)
+        let snake = [];
+        let direction = 'RIGHT';
+        let nextDirection = 'RIGHT';
+        
+        let foods = []; // Array of {x, y, char, isCorrect}
+        let gameLoopTimer = null;
+        let normalSpeed = 250; // Milliseconds per tick, normal
+        let fastSpeed = 80;    // Milliseconds per tick, fast
+        let speed = normalSpeed; 
+        
+        let lastKey = '';
+        let lastKeyTime = 0;
+        let isAccelerating = false;
+
+        // Visual Skins DB
+        const skins = {
+            ink: { head: '#1f1911', body: 'rgba(31, 25, 17, alpha)', font: '#fbf8f3' },
+            vermillion: { head: '#991b1b', body: 'rgba(185, 28, 28, alpha)', font: '#fef08a' },
+            porcelain: { head: '#1e3a8a', body: 'rgba(29, 78, 216, alpha)', font: '#ffffff' },
+            jade: { head: '#065f46', body: 'rgba(4, 120, 87, alpha)', font: '#f0fdf4' },
+            gold: { head: '#92400e', body: 'rgba(217, 119, 6, alpha)', font: '#fffbeb' }
+        };
+
+        // Audio System
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+        // 1. Web Audio Pentatonic BGM Synth
+        let bgmSynth = {
+            isPlaying: false,
+            timer: null,
+            volume: 0.15,
+            gainNode: null,
+            step: 0,
+            
+            init() {
+                this.gainNode = audioCtx.createGain();
+                this.gainNode.gain.setValueAtTime(this.volume, audioCtx.currentTime);
+                this.gainNode.connect(audioCtx.destination);
+            },
+            
+            playNote(freq, type = 'sine', duration = 0.5, delay = 0) {
+                if (!this.isPlaying) return;
+                try {
+                    const osc = audioCtx.createOscillator();
+                    const noteGain = audioCtx.createGain();
+                    
+                    osc.type = type;
+                    osc.frequency.setValueAtTime(freq, audioCtx.currentTime + delay);
+                    
+                    // Plucked string envelope
+                    noteGain.gain.setValueAtTime(0, audioCtx.currentTime + delay);
+                    noteGain.gain.linearRampToValueAtTime(this.volume, audioCtx.currentTime + delay + 0.02);
+                    noteGain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + delay + duration);
+                    
+                    osc.connect(noteGain);
+                    noteGain.connect(this.gainNode);
+                    
+                    osc.start(audioCtx.currentTime + delay);
+                    osc.stop(audioCtx.currentTime + delay + duration);
+                } catch (e) {
+                    console.warn(e);
+                }
+            },
+
+            tracks: {
+                guqin: {
+                    tempo: 140,
+                    type: 'triangle', // Warm pluck
+                    melody: [
+                        261.63, 329.63, 392.00, 440.00, 523.25, 392.00, 329.63, 293.66,
+                        329.63, 392.00, 440.00, 523.25, 587.33, 523.25, 440.00, 392.00,
+                        220.00, 261.63, 293.66, 329.63, 392.00, 293.66, 261.63, 196.00
+                    ]
+                },
+                xiao: {
+                    tempo: 90,
+                    type: 'sine', // Soft flute
+                    melody: [
+                        329.63, 392.00, 523.25, 587.33, 659.25, 587.33, 523.25, 440.00,
+                        392.00, 440.00, 523.25, 392.00, 329.63, 293.66, 329.63, 220.00,
+                        261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25
+                    ]
+                },
+                pipa: {
+                    tempo: 240,
+                    type: 'sawtooth', // Plucky tense lutelike sound
+                    melody: [
+                        220.00, 220.00, 293.66, 293.66, 329.63, 329.63, 392.00, 329.63,
+                        293.66, 293.66, 220.00, 220.00, 196.00, 196.00, 220.00, 220.00,
+                        440.00, 440.00, 392.00, 392.00, 587.33, 587.33, 659.25, 523.25
+                    ]
+                }
+            },
+
+            start(trackId) {
+                this.stop();
+                if (trackId === 'none') return;
+                this.isPlaying = true;
+                this.step = 0;
+                
+                if (!this.gainNode) this.init();
+                
+                const track = this.tracks[trackId];
+                const interval = (60 / track.tempo) * 1000;
+                
+                const tick = () => {
+                    if (!this.isPlaying) return;
+                    const freq = track.melody[this.step % track.melody.length];
+                    this.playNote(freq, track.type, (interval / 1000) * 1.6);
+                    this.step++;
+                    this.timer = setTimeout(tick, interval);
+                };
+                
+                tick();
+            },
+
+            stop() {
+                this.isPlaying = false;
+                if (this.timer) {
+                    clearTimeout(this.timer);
+                    this.timer = null;
+                }
+            },
+
+            setVolume(val) {
+                this.volume = parseFloat(val);
+                if (this.gainNode) {
+                    this.gainNode.gain.setValueAtTime(this.volume, audioCtx.currentTime);
+                }
+            }
+        };
+
+        // Initialize Audio Context easily
+        function initAudio() {
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        // BGM controller wrappers
+        function changeBgm(val) {
+            initAudio();
+            currentBgm = val;
+            if (!isPaused && !isGameOver && !isGameWon) {
+                bgmSynth.start(val);
+            }
+        }
+
+        function changeBgmVolume(val) {
+            bgmSynth.setVolume(val);
+            document.getElementById('volume-val').innerText = Math.round(val * 200) + '%';
+        }
+
+        function resumeBgm() {
+            if (currentBgm !== 'none') {
+                bgmSynth.start(currentBgm);
+            }
+        }
+
+        function pauseBgm() {
+            bgmSynth.stop();
+        }
+
+        function changeSkin(val) {
+            snakeSkin = val;
+            drawCanvasFrame();
+        }
+
+        // Play feedback sounds via synthesized OscillatorNode
+        function playSfx(type) {
+            try {
+                initAudio();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                if (type === 'correct') {
+                    // Quick nice ding sound
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(523.25, audioCtx.currentTime); // C5
+                    osc.frequency.exponentialRampToValueAtTime(880, audioCtx.currentTime + 0.15); // A5
+                    gain.gain.setValueAtTime(0.15, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.2);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + 0.2);
+                } else if (type === 'wrong' || type === 'hit') {
+                    // Low error buzzer
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(150, audioCtx.currentTime);
+                    osc.frequency.exponentialRampToValueAtTime(80, audioCtx.currentTime + 0.3);
+                    gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.35);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + 0.35);
+                } else if (type === 'win') {
+                    // Upward fanfare
+                    const now = audioCtx.currentTime;
+                    gain.gain.setValueAtTime(0.15, now);
+                    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.6);
+                    
+                    osc.type = 'sine';
+                    osc.frequency.setValueAtTime(261.63, now); // C4
+                    osc.frequency.setValueAtTime(329.63, now + 0.1); // E4
+                    osc.frequency.setValueAtTime(392.00, now + 0.2); // G4
+                    osc.frequency.setValueAtTime(523.25, now + 0.3); // C5
+                    osc.start();
+                    osc.stop(now + 0.6);
+                }
+            } catch (e) {
+                console.warn('Audio play failure:', e);
+            }
+        }
+
+        // Web Speech API for reading a single character immediately on eat
+        function speakChar(char) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel(); // Stop ongoing speech immediately for responsive feedback
+                const utterance = new SpeechSynthesisUtterance(char);
+                utterance.lang = 'zh-CN';
+                utterance.rate = 1.3; // Slightly faster for gameplay flow
+                utterance.pitch = 1.0;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        // Web Speech API for reciting entire poem
+        function reciteCurrentPoem() {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                
+                const sentence = `${currentPoem.title}。${currentPoem.author}。${currentPoem.content}`;
+                const utterance = new SpeechSynthesisUtterance(sentence);
+                utterance.lang = 'zh-CN';
+                utterance.rate = 0.85; // Elegant slow reading
+                utterance.pitch = 1.0;
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("抱歉，您的浏览器不支持语音朗读功能。");
+            }
+        }
+
+        window.onload = function() {
+            canvas = document.getElementById('game-canvas');
+            ctx = canvas.getContext('2d');
+            
+            // Build preset options
+            const selectEl = document.getElementById('poem-select');
+            PRESET_POEMS.forEach(p => {
+                const opt = document.createElement('option');
+                opt.value = p.id;
+                opt.innerText = `${p.title} (${p.author})`;
+                selectEl.appendChild(opt);
+            });
+            selectEl.addEventListener('change', (e) => {
+                const found = PRESET_POEMS.find(p => p.id === e.target.value);
+                if (found) loadPoem(found);
+            });
+
+            // Initialize touch swipes
+            setupTouchGestures();
+
+            // Set up viewport resizer
+            window.addEventListener('resize', handleCanvasResize);
+
+            // Load initial poem
+            loadPoem(PRESET_POEMS[0]);
+            
+            // Initial render
+            handleCanvasResize();
+            drawCanvasFrame();
+        };
+
+        // Resize handler
+        function handleCanvasResize() {
+            const parent = canvas.parentElement;
+            const minDim = Math.min(parent.clientWidth - 16, parent.clientHeight - 16, 500);
+            
+            // Make sure the width and height are divisible by gridCount
+            canvas.width = Math.floor(minDim / gridCount) * gridCount;
+            canvas.height = canvas.width; // Maintain square aspect ratio
+            
+            gridSize = canvas.width / gridCount;
+            drawCanvasFrame();
+        }
+
+        function loadPoem(poem) {
+            currentPoem = poem;
+            
+            // Document updates
+            document.getElementById('poem-title').innerText = poem.title;
+            document.getElementById('poem-author').innerText = poem.author;
+            document.getElementById('poem-dynasty').innerText = poem.dynasty || "唐";
+
+            // Extract pure Chinese letters to track progress
+            pureChars = [];
+            rawCharMap = [];
+            const text = poem.content;
+            const skipRegex = /[\s，。？！；：、“”（）《》\n\r]/;
+            
+            for (let i = 0; i < text.length; i++) {
+                if (!skipRegex.test(text[i])) {
+                    pureChars.push(text[i]);
+                    rawCharMap.push(i);
+                }
+            }
+
+            // Create cloze test indices (For High-level difficulty)
+            hiddenIndices = [];
+            if (difficulty === 'hard') {
+                // Randomly hide 35% of the characters
+                const hideCount = Math.floor(pureChars.length * 0.35);
+                while (hiddenIndices.length < hideCount) {
+                    const idx = Math.floor(Math.random() * pureChars.length);
+                    if (!hiddenIndices.includes(idx)) {
+                        hiddenIndices.push(idx);
+                    }
+                }
+            }
+
+            // Reset progression variables
+            targetIndex = 0;
+            score = 0;
+            lives = 3;
+            isGameOver = false;
+            isGameWon = false;
+            isPaused = true;
+            isAccelerating = false;
+            speed = normalSpeed;
+            pauseBgm();
+
+            updatePoemDisplay();
+            updateScoresAndLives();
+            resetSnakeState();
+            
+            // Hide overlay first, ready to start manually
+            showOverlay('scroll', '《' + poem.title + '》准备就绪', '选择当前难度与皮肤，准备开始背书挑战！', '开始');
+        }
+
+        // Dynamically renders the poem on the left sidebar
+        function updatePoemDisplay() {
+            const container = document.getElementById('poem-container');
+            container.innerHTML = '';
+
+            let text = currentPoem.content;
+            let currentSentenceEl = document.createElement('div');
+            currentSentenceEl.className = 'py-1 flex flex-wrap justify-center items-center gap-1.5';
+            
+            let pureIndexTracker = 0;
+
+            for (let i = 0; i < text.length; i++) {
+                const char = text[i];
+                
+                // Break sentence dynamically on major punctuation marks
+                if (char === '，' || char === '。' || char === '？' || char === '！' || char === '\n') {
+                    // Append punctuation
+                    const puncSpan = document.createElement('span');
+                    puncSpan.className = 'text-stone-400 font-sans mx-0.5';
+                    puncSpan.innerText = char;
+                    currentSentenceEl.appendChild(puncSpan);
+                    
+                    container.appendChild(currentSentenceEl);
+                    currentSentenceEl = document.createElement('div');
+                    currentSentenceEl.className = 'py-1 flex flex-wrap justify-center items-center gap-1.5';
+                    continue;
+                }
+
+                // Normal letter
+                const span = document.createElement('span');
+                span.innerText = char;
+                span.className = 'w-8 h-8 md:w-10 md:h-10 flex items-center justify-center border rounded-lg text-lg md:text-xl font-bold transition-all duration-300 ';
+
+                const isCurrentEaten = pureIndexTracker < targetIndex;
+                const isCurrentTarget = pureIndexTracker === targetIndex;
+
+                // Adjust styles based on difficulty and status
+                if (isCurrentEaten) {
+                    // Eaten successfully
+                    span.className += 'bg-amber-100/80 border-amber-900/30 text-amber-900/60 font-medium';
+                } else if (isCurrentTarget && difficulty === 'easy') {
+                    // Target next (Easy mode - highly highlighted)
+                    span.className += 'bg-rose-100 border-rose-400 text-rose-800 shadow-sm font-black scale-105 animate-pulse';
+                } else {
+                    // Un-eaten
+                    if (difficulty === 'hard' && hiddenIndices.includes(pureIndexTracker)) {
+                        // Advanced mode hidden clozes
+                        span.innerText = '＿';
+                        span.className += 'bg-stone-200/50 border-stone-300 text-stone-400 font-sans';
+                    } else {
+                        span.className += 'bg-white border-stone-200 text-stone-700 shadow-sm';
+                    }
+                }
+
+                currentSentenceEl.appendChild(span);
+                pureIndexTracker++;
+            }
+
+            if (currentSentenceEl.children.length > 0) {
+                container.appendChild(currentSentenceEl);
+            }
+
+            // Update Target Label dynamically
+            const label = document.getElementById('target-char-display');
+            if (targetIndex < pureChars.length) {
+                if (difficulty === 'easy') {
+                    label.innerText = pureChars[targetIndex];
+                } else {
+                    label.innerText = '？'; // Mystery target
+                }
+            } else {
+                label.innerText = '完';
+            }
+
+            // Update Progress Bar
+            const progPct = pureChars.length > 0 ? Math.round((targetIndex / pureChars.length) * 100) : 0;
+            document.getElementById('game-progress').innerText = progPct + '%';
+            document.getElementById('game-progress-bar').style.width = progPct + '%';
+        }
+
+        // Open/Close AI Drawer panel
+        function openExplainPanel() {
+            const panel = document.getElementById('ai-panel');
+            panel.classList.remove('translate-x-full');
+            // Suggest auto-generation
+            generateExplanation();
+        }
+
+        function closeExplainPanel() {
+            document.getElementById('ai-panel').classList.add('translate-x-full');
+        }
+
+        // Generate Explanation of poem via Gemini API
+        async function generateExplanation() {
+            const container = document.getElementById('ai-explain-result');
+            container.innerHTML = `
+                <div class="flex items-center justify-center p-6 text-stone-500">
+                    <div class="animate-spin text-amber-800 text-2xl mr-2"><i class="fa-solid fa-yin-yang"></i></div>
+                    <span>AI 正在引经据典，深度译解...</span>
+                </div>
+            `;
+
+            const prompt = `你是一位精通中国古典国学和古代文学的知名教授。请深度解析诗词《${currentPoem.title}》（作者：${currentPoem.author}，内容：${currentPoem.content}）。
+            内容包括：
+            1. 现代文极佳意译。
+            2. 创作背景以及这首诗传递的深层意象或哲理。
+            3. 针对记忆背诵，给出一些技巧、押韵说明、或巧妙联想以帮助背诵。
+            请用优美的、排版清晰的、富有古典底蕴的Markdown格式回答。`;
+
+            try {
+                // Call Gemini API 
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=`;
+                const payload = {
+                    contents: [{ parts: [{ text: prompt }] }],
+                    systemInstruction: {
+                        parts: [{ text: "你是一个优雅渊博的古诗词助教，回答要兼具学术深度与趣味记忆，格式清晰大方。" }]
+                    }
+                };
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+                
+                if (result.candidates?.[0]?.content?.parts?.[0]?.text) {
+                    const text = result.candidates[0].content.parts[0].text;
+                    // Format response Markdown to HTML simply
+                    container.innerHTML = formatMarkdown(text);
+                } else {
+                    container.innerHTML = `<p class="text-rose-600 font-sans">解析出错：无法获取AI解析。请检查网络后重试。</p>`;
+                }
+            } catch (err) {
+                console.error(err);
+                container.innerHTML = `<p class="text-rose-600 font-sans">网络连通异常，AI目前暂时无法连线。您可以直接在左边对照原文并开始游玩。</p>`;
+            }
+        }
+
+        // Custom User AI prompt
+        async function submitAIQuery() {
+            const input = document.getElementById('ai-query-input');
+            const q = input.value.trim();
+            if (!q) return;
+
+            const container = document.getElementById('ai-explain-result');
+            const userMsg = document.createElement('div');
+            userMsg.className = 'bg-stone-200 border border-stone-300 p-3 rounded-xl mt-4 text-xs font-sans text-stone-800';
+            userMsg.innerHTML = `<span class="font-bold">问：</span> ${q}`;
+            container.appendChild(userMsg);
+
+            const responseMsg = document.createElement('div');
+            responseMsg.className = 'p-3 bg-amber-50/50 border border-amber-200 rounded-xl mt-2 text-xs font-sans text-stone-700';
+            responseMsg.innerHTML = `<span>AI 正在研读提问...</span>`;
+            container.appendChild(responseMsg);
+
+            input.value = '';
+
+            const prompt = `用户针对古诗《${currentPoem.title}》（内容：${currentPoem.content}）提问了以下内容："${q}"。请用专业的、生动的方式为用户解答。`;
+
+            try {
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=`;
+                const payload = {
+                    contents: [{ parts: [{ text: prompt }] }]
+                };
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+                if (result.candidates?.[0]?.content?.parts?.[0]?.text) {
+                    responseMsg.innerHTML = formatMarkdown(result.candidates[0].content.parts[0].text);
+                } else {
+                    responseMsg.innerHTML = "抱歉，遇到了一些意外，无法回答此提问。";
+                }
+            } catch (e) {
+                responseMsg.innerHTML = "网络不稳定，未能连接至AI。请检查网络。";
+            }
+        }
+
+        // Custom Poem Generation via Gemini
+        function openAICreationModal() {
+            document.getElementById('ai-creation-modal').classList.remove('hidden');
+        }
+
+        function closeAICreationModal() {
+            document.getElementById('ai-creation-modal').classList.add('hidden');
+        }
+
+        async function submitAICreation() {
+            const promptInput = document.getElementById('ai-prompt');
+            const theme = promptInput.value.trim() || "科技与程序员";
+            const format = document.getElementById('ai-format').value;
+            const tone = document.getElementById('ai-tone').value;
+
+            const loader = document.getElementById('ai-gen-loader');
+            loader.classList.remove('hidden');
+
+            const stylePrompt = `你是一位唐代浪漫主义巅峰诗人。请帮我写一首符合近体诗格律标准的五言或七言绝句。
+            - 题材/主题：${theme}
+            - 格式：${format === '5-char' ? '五言绝句 (每句五个字，共四句，合计20个字)' : '七言绝句 (每句七个字，共四句，合计28个字)'}
+            - 情感基调：${tone}
+            
+            输出时，必须以规范的JSON格式返回（不要包含任何Markdown标签如\`\`\`json，直接输出纯文本），JSON结构如下：
+            {
+              "title": "（起一个好听的、富有古典诗意的主题相关的标题）",
+              "author": "（比如：墨韵AI）",
+              "dynasty": "宋",
+              "content": "（在这里输出完整一首绝句，字与字之间必须用标准的，，。句号逗号标出，例如：'春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。'，千万不要带有括号解释或空格，保证是正宗的古典绝句）"
+            }`;
+
+            try {
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=`;
+                const payload = {
+                    contents: [{ parts: [{ text: stylePrompt }] }],
+                    generationConfig: {
+                        responseMimeType: "application/json"
+                    }
+                };
+
+                const response = await fetch(apiUrl, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+                const result = await response.json();
+                
+                if (result.candidates?.[0]?.content?.parts?.[0]?.text) {
+                    const cleanJson = result.candidates[0].content.parts[0].text.trim();
+                    const aiPoem = JSON.parse(cleanJson);
+                    
+                    // Add dynamically to PRESET_POEMS
+                    aiPoem.id = "ai_" + Date.now();
+                    PRESET_POEMS.push(aiPoem);
+                    
+                    // Re-append to selectors
+                    const selectEl = document.getElementById('poem-select');
+                    const opt = document.createElement('option');
+                    opt.value = aiPoem.id;
+                    opt.innerText = `✨ ${aiPoem.title} (AI新制)`;
+                    selectEl.appendChild(opt);
+                    selectEl.value = aiPoem.id;
+
+                    // Close modal & load AI poem
+                    closeAICreationModal();
+                    loadPoem(aiPoem);
+                }
+            } catch (err) {
+                console.error(err);
+                alert("AI诗仙构思有些迟缓，请确保网络可用或再试一次！");
+            } finally {
+                loader.classList.add('hidden');
+            }
+        }
+
+        // Helper to parse basic markdown lists and bold text simply
+        function formatMarkdown(md) {
+            return md
+                .replace(/\n\n/g, '<br><br>')
+                .replace(/\n/g, '<br>')
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                .replace(/\*(.*?)\*/g, '<em>$1</em>')
+                .replace(/### (.*?)(<br>|$)/g, '<h4 class="font-bold text-amber-950 mt-3 text-sm">$1</h4>')
+                .replace(/## (.*?)(<br>|$)/g, '<h3 class="font-bold text-amber-950 mt-4 text-base">$1</h3>');
+        }
+
+        function changeDifficulty(val) {
+            difficulty = val;
+            
+            const note = document.getElementById('difficulty-note');
+            if (val === 'easy') {
+                note.innerText = '初阶提示：左侧古诗词有完整提示，且目标汉字高亮，棋盘上标出“下一个字”。';
+            } else if (val === 'medium') {
+                note.innerText = '中阶提示：左侧原诗完整提供，但游戏棋盘中不会明确提示你要吃哪个字，需心中自行背诵。';
+            } else if (val === 'hard') {
+                note.innerText = '高阶提示：左侧原诗部分汉字已挖空！无多余目标提示。彻底检验背诵默写能力！';
+            }
+
+            // Reload same poem to trigger correct state
+            loadPoem(currentPoem);
+        }
+
+        function toggleHelpModal(show) {
+            const modal = document.getElementById('help-modal');
+            if (show) modal.classList.remove('hidden');
+            else modal.classList.add('hidden');
+        }
+
+        function updateScoresAndLives() {
+            document.getElementById('score-display').innerText = score;
+            const livesEl = document.getElementById('lives-display');
+            livesEl.innerHTML = '';
+            for (let i = 0; i < 3; i++) {
+                const heart = document.createElement('i');
+                if (i < lives) {
+                    heart.className = 'fa-solid fa-heart';
+                } else {
+                    heart.className = 'fa-regular fa-heart text-stone-300';
+                }
+                livesEl.appendChild(heart);
+            }
+        }
+
+        function showOverlay(icon, title, desc, btnText) {
+            document.getElementById('overlay-icon').className = `fa-solid fa-${icon}`;
+            document.getElementById('overlay-title').innerText = title;
+            document.getElementById('overlay-desc').innerText = desc;
+            document.getElementById('overlay-btn').querySelector('span').innerText = btnText;
+            document.getElementById('screen-overlay').classList.remove('hidden');
+        }
+
+        function hideOverlay() {
+            document.getElementById('screen-overlay').classList.add('hidden');
+        }
+
+        function resetSnakeState() {
+            // Set Snake to middle moving right
+            snake = [
+                { x: 10, y: 10 },
+                { x: 9, y: 10 },
+                { x: 8, y: 10 }
+            ];
+            direction = 'RIGHT';
+            nextDirection = 'RIGHT';
+            spawnFoodGrid();
+        }
+
+        // Spawn a new grid of foods
+        function spawnFoodGrid() {
+            foods = [];
+            if (targetIndex >= pureChars.length) return; // level cleared
+
+            // 1. Spawning the CORRECT word food
+            const correctChar = pureChars[targetIndex];
+            let cPos = getRandomGridPos();
+            
+            foods.push({
+                x: cPos.x,
+                y: cPos.y,
+                char: correctChar,
+                isCorrect: true
+            });
+
+            // 2. Spawning 4-5 INCORRECT (distractor) words from remaining or general pools
+            const pool = [];
+            // Create list of candidates from other parts of the poem to distract
+            pureChars.forEach((ch, idx) => {
+                if (idx !== targetIndex && !pool.includes(ch)) pool.push(ch);
+            });
+            // Fill with common words if pool is small
+            const commonDistractors = "山河日落花晓夜春风雨照月白水空朝雪".split('');
+            while (pool.length < 5) {
+                const r = commonDistractors[Math.floor(Math.random() * commonDistractors.length)];
+                if (!pool.includes(r)) pool.push(r);
+            }
+
+            // Spawn 4 distractors randomly
+            const distractorCount = 4;
+            for (let i = 0; i < distractorCount; i++) {
+                let dPos = getRandomGridPos();
+                let randChar = pool[Math.floor(Math.random() * pool.length)];
+                
+                foods.push({
+                    x: dPos.x,
+                    y: dPos.y,
+                    char: randChar,
+                    isCorrect: randChar === correctChar // just in case it duplicates
+                });
+            }
+        }
+
+        // Get safe random position not occupied by snake or food
+        function getRandomGridPos() {
+            let tries = 0;
+            while (tries < 200) {
+                const rx = Math.floor(Math.random() * gridCount);
+                const ry = Math.floor(Math.random() * gridCount);
+                
+                // Check snake occupancy
+                const onSnake = snake.some(seg => seg.x === rx && seg.y === ry);
+                // Check existing food occupancy
+                const onFood = foods.some(f => f.x === rx && f.y === ry);
+
+                // Margin check (stay slightly away from direct walls to make eating first spawns fairer)
+                const nearWall = rx === 0 || rx === gridCount - 1 || ry === 0 || ry === gridCount - 1;
+
+                if (!onSnake && !onFood && (!nearWall || tries > 100)) {
+                    return { x: rx, y: ry };
+                }
+                tries++;
+            }
+            // fallback
+            return { x: 5, y: 5 };
+        }
+
+        // Navigation listener (keyboard)
+        document.addEventListener('keydown', function(e) {
+            if (isPaused || isGameOver || isGameWon) return;
+
+            const now = Date.now();
+            const key = e.key;
+            const moveKeys = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'w', 'a', 's', 'd', 'W', 'A', 'S', 'D'];
+            
+            if (moveKeys.includes(key)) {
+                if (key === lastKey && (now - lastKeyTime) < 300) {
+                    if (!isAccelerating) {
+                        isAccelerating = true;
+                        speed = fastSpeed;
+                        clearInterval(gameLoopTimer);
+                        gameLoopTimer = setInterval(gameStep, speed);
+                    }
+                }
+                lastKey = key;
+                lastKeyTime = now;
+            }
+
+            switch(e.key) {
+                case 'ArrowUp':
+                case 'w':
+                case 'W':
+                    if (direction !== 'DOWN') nextDirection = 'UP';
+                    e.preventDefault();
+                    break;
+                case 'ArrowDown':
+                case 's':
+                case 'S':
+                    if (direction !== 'UP') nextDirection = 'DOWN';
+                    e.preventDefault();
+                    break;
+                case 'ArrowLeft':
+                case 'a':
+                case 'A':
+                    if (direction !== 'RIGHT') nextDirection = 'LEFT';
+                    e.preventDefault();
+                    break;
+                case 'ArrowRight':
+                case 'd':
+                case 'D':
+                    if (direction !== 'LEFT') nextDirection = 'RIGHT';
+                    e.preventDefault();
+                    break;
+            }
+        });
+
+        // 取消加速
+        document.addEventListener('keyup', function(e) {
+            if (e.key === lastKey && isAccelerating) {
+                isAccelerating = false;
+                speed = normalSpeed;
+                if (!isPaused && !isGameOver && !isGameWon) {
+                    clearInterval(gameLoopTimer);
+                    gameLoopTimer = setInterval(gameStep, speed);
+                }
+            }
+        });
+
+        // Virtual Touch Controls
+        function sendDirection(dir) {
+            if (isPaused || isGameOver || isGameWon) return;
+            if (dir === 'UP' && direction !== 'DOWN') nextDirection = 'UP';
+            if (dir === 'DOWN' && direction !== 'UP') nextDirection = 'DOWN';
+            if (dir === 'LEFT' && direction !== 'RIGHT') nextDirection = 'LEFT';
+            if (dir === 'RIGHT' && direction !== 'LEFT') nextDirection = 'RIGHT';
+        }
+
+        // Mobile Swiping mechanics
+        let touchStartX = 0;
+        let touchStartY = 0;
+        function setupTouchGestures() {
+            const touchArea = document.getElementById('game-canvas');
+            
+            touchArea.addEventListener('touchstart', function(e) {
+                touchStartX = e.changedTouches[0].screenX;
+                touchStartY = e.changedTouches[0].screenY;
+                // prevent zooming/scrolling on the canvas while playing
+                if (!isPaused) e.preventDefault();
+            }, { passive: false });
+
+            touchArea.addEventListener('touchmove', function(e) {
+                if (!isPaused) e.preventDefault();
+            }, { passive: false });
+
+            touchArea.addEventListener('touchend', function(e) {
+                if (isPaused || isGameOver || isGameWon) return;
+                
+                const diffX = e.changedTouches[0].screenX - touchStartX;
+                const diffY = e.changedTouches[0].screenY - touchStartY;
+                
+                // Detect swipe axis
+                if (Math.abs(diffX) > Math.abs(diffY)) {
+                    // Horizontal
+                    if (Math.abs(diffX) > 30) {
+                        if (diffX > 0 && direction !== 'LEFT') nextDirection = 'RIGHT';
+                        else if (diffX < 0 && direction !== 'RIGHT') nextDirection = 'LEFT';
+                    }
+                } else {
+                    // Vertical
+                    if (Math.abs(diffY) > 30) {
+                        if (diffY > 0 && direction !== 'UP') nextDirection = 'DOWN';
+                        else if (diffY < 0 && direction !== 'DOWN') nextDirection = 'UP';
+                    }
+                }
+            }, { passive: true });
+        }
+
+        function startGame() {
+            if (isGameOver || isGameWon) {
+                loadPoem(currentPoem);
+            }
+            isPaused = false;
+            hideOverlay();
+            
+            document.getElementById('pause-icon').className = "fa-solid fa-pause";
+            document.getElementById('pause-text').innerText = "暂停";
+
+            initAudio();
+            resumeBgm();
+
+            if (gameLoopTimer) clearInterval(gameLoopTimer);
+            gameLoopTimer = setInterval(gameStep, speed);
+        }
+
+        function togglePause() {
+            if (isGameOver || isGameWon) return;
+            isPaused = !isPaused;
+            
+            const btnIcon = document.getElementById('pause-icon');
+            const btnText = document.getElementById('pause-text');
+
+            if (isPaused) {
+                clearInterval(gameLoopTimer);
+                pauseBgm();
+                showOverlay('circle-pause', '行墨暂停', '墨韵未息，调整气息。点击继续吃下正确的古诗文段！', '继续背诵');
+                btnIcon.className = "fa-solid fa-play";
+                btnText.innerText = "继续";
+            } else {
+                hideOverlay();
+                initAudio();
+                resumeBgm();
+                gameLoopTimer = setInterval(gameStep, speed);
+                btnIcon.className = "fa-solid fa-pause";
+                btnText.innerText = "暂停";
+            }
+        }
+
+        function resetGame() {
+            clearInterval(gameLoopTimer);
+            pauseBgm();
+            loadPoem(currentPoem);
+        }
+
+        // Major game step function triggered in interval
+        function gameStep() {
+            if (isPaused || isGameOver || isGameWon) return;
+
+            direction = nextDirection;
+            const head = { ...snake[0] };
+
+            // Advance head position
+            if (direction === 'UP') head.y -= 1;
+            else if (direction === 'DOWN') head.y += 1;
+            else if (direction === 'LEFT') head.x -= 1;
+            else if (direction === 'RIGHT') head.x += 1;
+
+            // Collision Check: Wall
+            if (head.x < 0 || head.x >= gridCount || head.y < 0 || head.y >= gridCount) {
+                handleLifeLoss("笔墨出界！", "贪吃蛇游荡到了棋盘画卷边缘外。");
+                return;
+            }
+
+            // Collision Check: Self
+            if (snake.some(segment => segment.x === head.x && segment.y === head.y)) {
+                handleLifeLoss("咬到己身！", "笔锋凌乱，贪吃蛇和自己的尾巴撞在了一起。");
+                return;
+            }
+
+            // Move Head Forward
+            snake.unshift(head);
+
+            // Collision Check: Food Eating
+            let eatenIndex = -1;
+            for (let i = 0; i < foods.length; i++) {
+                if (foods[i].x === head.x && foods[i].y === head.y) {
+                    eatenIndex = i;
+                    break;
+                }
+            }
+
+            if (eatenIndex !== -1) {
+                const foodItem = foods[eatenIndex];
+                if (foodItem.isCorrect || foodItem.char === pureChars[targetIndex]) {
+                    // Eaten correctly!
+                    speakChar(foodItem.char); // 1. 朗读吃到的字
+                    playSfx('correct');
+                    score += 10;
+                    targetIndex++;
+
+                    updatePoemDisplay();
+                    updateScoresAndLives();
+
+                    // Check level completion
+                    if (targetIndex >= pureChars.length) {
+                        isGameWon = true;
+                        playSfx('win');
+                        clearInterval(gameLoopTimer);
+                        pauseBgm();
+                        
+                        // Congratulate and recite
+                        showOverlay('trophy', '金榜题名！全诗达成', `恭喜您在【${difficulty === 'easy' ? '初阶' : difficulty === 'medium' ? '中阶' : '高阶'}】完美完成了《${currentPoem.title}》的默写与背诵！得分：${score}`, '重新开始');
+                        reciteCurrentPoem();
+                    } else {
+                        // Respawn grid
+                        spawnFoodGrid();
+                    }
+                } else {
+                    // Eaten INCORRECT distractor
+                    playSfx('wrong');
+                    
+                    // Deduct life
+                    lives--;
+                    updateScoresAndLives();
+
+                    // Short visual alert or snake shrinkage
+                    snake.pop(); // snake doesn't grow on wrong food
+                    
+                    // Flash error prompt briefly
+                    if (lives <= 0) {
+                        triggerGameOver("墨尽人散！", `您误食了错别字'${foodItem.char}'，生命值耗尽，未能完整背下《${currentPoem.title}》。再来一局试试吧！`);
+                    } else {
+                        // Keep playing, just alert and respawn to prevent getting stuck
+                        spawnFoodGrid();
+                    }
+                }
+            } else {
+                // Just normal walking
+                snake.pop();
+            }
+
+            // Render updated state
+            drawCanvasFrame();
+        }
+
+        // Penalties/Life Loss details
+        function handleLifeLoss(actionName, description) {
+            playSfx('hit');
+            lives--;
+            updateScoresAndLives();
+
+            if (lives <= 0) {
+                triggerGameOver(actionName, `${description}生命用尽。多加练习，定能成诵！`);
+            } else {
+                // Reset positions to keep playing but lose a life
+                resetSnakeState();
+                // Prompt brief pause so player doesn't instantly die on respawn
+                togglePause();
+            }
+        }
+
+        function triggerGameOver(title, message) {
+            isGameOver = true;
+            clearInterval(gameLoopTimer);
+            pauseBgm();
+            showOverlay('skull-crossbones', title, message, '重新研墨背诵');
+        }
+
+        function drawCanvasFrame() {
+            // Clear frame
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Draw grid outline slightly for elegance
+            ctx.strokeStyle = 'rgba(140, 123, 100, 0.05)';
+            ctx.lineWidth = 1;
+            for (let i = 0; i <= gridCount; i++) {
+                ctx.beginPath();
+                ctx.moveTo(i * gridSize, 0);
+                ctx.lineTo(i * gridSize, canvas.height);
+                ctx.stroke();
+
+                ctx.beginPath();
+                ctx.moveTo(0, i * gridSize);
+                ctx.lineTo(canvas.width, i * gridSize);
+                ctx.stroke();
+            }
+
+            // Draw Foods
+            foods.forEach(food => {
+                // Food bounding box / scroll design
+                const centerX = food.x * gridSize + gridSize / 2;
+                const centerY = food.y * gridSize + gridSize / 2;
+
+                // Glowing background for correct target food (Easy mode only)
+                if (food.isCorrect && difficulty === 'easy') {
+                    const grad = ctx.createRadialGradient(centerX, centerY, 3, centerX, centerY, gridSize * 0.7);
+                    grad.addColorStop(0, 'rgba(239, 68, 68, 0.4)');
+                    grad.addColorStop(1, 'rgba(239, 68, 68, 0)');
+                    ctx.fillStyle = grad;
+                    ctx.beginPath();
+                    ctx.arc(centerX, centerY, gridSize * 0.7, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                // Food design (Classical wax stamp or scroll look)
+                ctx.fillStyle = food.isCorrect && difficulty === 'easy' ? '#991b1b' : '#332715';
+                ctx.beginPath();
+                ctx.arc(centerX, centerY, gridSize * 0.42, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Inner ink design
+                ctx.strokeStyle = '#fbf8f3';
+                ctx.lineWidth = 1.2;
+                ctx.beginPath();
+                ctx.arc(centerX, centerY, gridSize * 0.35, 0, Math.PI * 2);
+                ctx.stroke();
+
+                // Render Char
+                ctx.fillStyle = '#fbf8f3';
+                ctx.font = `bold ${Math.floor(gridSize * 0.52)}px 'Noto Serif SC', 'SimSun', serif`;
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(food.char, centerX, centerY);
+            });
+
+            // 获取蛇当前吃到的字符数组（按顺序排列）
+            const collected = pureChars.slice(0, targetIndex);
+
+            // Draw Snake
+            snake.forEach((seg, index) => {
+                const sX = seg.x * gridSize;
+                const sY = seg.y * gridSize;
+                const centerX = sX + gridSize / 2;
+                const centerY = sY + gridSize / 2;
+
+                const skin = skins[snakeSkin] || skins.ink;
+                const alpha = Math.max(0.3, 1 - (index / snake.length) * 0.7);
+
+                // 2. 使用选定皮肤的身体颜色填充
+                ctx.fillStyle = skin.body.replace('alpha', alpha);
+
+                ctx.beginPath();
+                ctx.arc(centerX, centerY, gridSize * 0.44, 0, Math.PI * 2);
+                ctx.fill();
+
+                // 3. 在蛇身段上逆序显示吃到的字 (第1个字滑倒最尾端，最近吃到的在颈部)
+                if (index > 0) {
+                    const charIndex = collected.length - index;
+                    if (charIndex >= 0 && charIndex < collected.length) {
+                        const char = collected[charIndex];
+                        ctx.fillStyle = skin.font;
+                        ctx.font = `bold ${Math.floor(gridSize * 0.52)}px 'Noto Serif SC', 'SimSun', serif`;
+                        ctx.textAlign = 'center';
+                        ctx.textBaseline = 'middle';
+                        ctx.fillText(char, centerX, centerY);
+                    }
+                }
+
+                // Draw brush texture inside head or eyes
+                if (index === 0) {
+                    ctx.fillStyle = skin.head;
+                    ctx.beginPath();
+                    ctx.arc(centerX, centerY, gridSize * 0.44, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    // Snake Eye representation
+                    ctx.fillStyle = '#ffffff';
+                    let eyeX1 = sX + gridSize * 0.3;
+                    let eyeX2 = sX + gridSize * 0.7;
+                    let eyeY = sY + gridSize * 0.4;
+                    if (direction === 'LEFT' || direction === 'RIGHT') {
+                        eyeX1 = sX + gridSize * 0.4;
+                        eyeX2 = sX + gridSize * 0.4;
+                        eyeY = sY + gridSize * 0.3;
+                        let eyeY2 = sY + gridSize * 0.7;
+                        ctx.beginPath(); ctx.arc(eyeX1, eyeY, 2, 0, Math.PI * 2); ctx.fill();
+                        ctx.beginPath(); ctx.arc(eyeX2, eyeY2, 2, 0, Math.PI * 2); ctx.fill();
+                    } else {
+                        ctx.beginPath(); ctx.arc(eyeX1, eyeY, 2, 0, Math.PI * 2); ctx.fill();
+                        ctx.beginPath(); ctx.arc(eyeX2, eyeY, 2, 0, Math.PI * 2); ctx.fill();
+                    }
+                }
+            });
+        }
+    </script>
+
+</body></html>
